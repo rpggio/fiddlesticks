@@ -33,3 +33,11 @@ To run either of the apps, from the app directory in `packages`:
 yarn install
 yarn start
 ```
+
+## Configuration
+
+Type Sketcher's font picker needs a Google Fonts API key, supplied via the `GOOGLE_FONTS_API_KEY` environment variable.
+
+## License
+
+[MIT](./LICENSE)

@@ -74,7 +74,7 @@ export function ItemEditor({ state$, store }: {
     </HStack>
 
     <FontPicker
-      apiKey="AIzaSyDiml_4Ps1fEZAaDuhr1hKDqvLb09waFME"
+      apiKey={process.env.GOOGLE_FONTS_API_KEY}
       limit={200}
       activeFontFamily={block.fontFamily}
       onChange={(nextFont) => {
